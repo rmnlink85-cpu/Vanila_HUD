@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "vanilla_hud",
+  "version": "${version}",
+  "name": "Vanilla HUD",
+  "description": "A vanilla-style client HUD, circular minimap and survival helpers.",
+  "authors": ["Vanilla HUD Team"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.vanillahud.VanillaHudClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
