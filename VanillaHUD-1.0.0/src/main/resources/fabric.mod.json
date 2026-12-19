@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "vanillahud",
+  "version": "${version}",
+  "name": "Vanilla HUD",
+  "description": "A lightweight client-side HUD enhancement for Minecraft 1.21.1.",
+  "authors": ["Vanilla HUD Team"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.vanillahud.VanillaHudClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
